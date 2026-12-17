@@ -9,4 +9,4 @@ The bot memory can take up to 20 messages - 10 questions from user and 10 respon
 
 Another challenge I faced is remembering OpenAI documentation keywords for making a request or getting back a clean response. Looking at their doc solved this.
 
-I used GROQ free plan as the requst destination and OpenAI was the messenger.
+I used GROQ free plan as the request destination and OpenAI was the messenger. Meaning, OpenAI wasn't called directly as the base request url.
