@@ -3,6 +3,7 @@ import sys
 import readline
 import openai
 from openai import OpenAI
+import tiny_rag
 
 
 MAX_MESSAGE = 20
